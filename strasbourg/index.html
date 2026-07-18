@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>À l'ombre à Strasbourg — Itinéraires piétons pour les fortes chaleurs | alombre</title>
+<meta name="description" content="Canicule à Strasbourg ? Calculez gratuitement votre itinéraire piéton à l'ombre : trajet le plus frais rue par rue, heure par heure, refuges de fraîcheur et indice de confort thermique ACI.">
+<meta name="author" content="À l'Ombre — alombre.net">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="geo.region" content="FR-75">
+<meta name="geo.placename" content="Paris">
+<link rel="canonical" href="https://alombre.net/strasbourg/">
+
+<!-- Performance : préconnexions aux services utilisés -->
+<link rel="preconnect" href="https://tile.openstreetmap.org" crossorigin>
+<link rel="dns-prefetch" href="https://overpass-api.de">
+<link rel="dns-prefetch" href="https://opendata.paris.fr">
+<link rel="dns-prefetch" href="https://nominatim.openstreetmap.org">
+<link rel="dns-prefetch" href="https://api.open-meteo.com">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="À l'Ombre">
+<meta property="og:title" content="À l'ombre à Strasbourg — Itinéraires piétons pour les fortes chaleurs | alombre">
+<meta property="og:description" content="Canicule à Strasbourg ? Calculez gratuitement votre itinéraire piéton à l'ombre : trajet le plus frais rue par rue, heure par heure, refuges de fraîcheur et indice de confort thermique ACI.">
+<meta property="og:url" content="https://alombre.net/strasbourg/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://alombre.net/icons/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="alombre : boucle de balade à l'ombre pour un chien, sur la carte">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="À l'ombre à Strasbourg — Itinéraires piétons pour les fortes chaleurs | alombre">
+<meta name="twitter:description" content="Canicule à Strasbourg ? Calculez gratuitement votre itinéraire piéton à l'ombre : trajet le plus frais rue par rue, heure par heure, refuges de fraîcheur et indice de confort thermique ACI.">
+<meta name="twitter:image" content="https://alombre.net/icons/og-image.png">
+
+<!-- PWA -->
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#F2F1EC">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="À l'Ombre">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="../icons/icon-512.png">
+
+<!-- Schema.org : application + FAQ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://alombre.net/strasbourg/#app",
+      "name": "alombre",
+      "url": "https://alombre.net/strasbourg/",
+      "description": "Canicule à Strasbourg ? Calculez gratuitement votre itinéraire piéton à l'ombre : trajet le plus frais rue par rue, heure par heure, refuges de fraîcheur et indice de confort thermique ACI.",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Any (navigateur web)",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Strasbourg"
+      },
+      "inLanguage": "fr-FR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "alombre",
+          "item": "https://alombre.net/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "À l'ombre à Strasbourg",
+          "item": "https://alombre.net/strasbourg/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://alombre.net/strasbourg/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Comment éviter la chaleur en traversant Strasbourg à pied ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Privilégiez les ruelles de la Grande-Île et les abords ombragés des canaux plutôt que les grandes avenues. L'application calcule l'ombre de chaque rue strasbourgeoise selon la position du soleil et vous guide par le chemin le plus frais."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le calcul d'ombre fonctionne-t-il avec les maisons à colombages ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui : la hauteur de chaque bâtiment vient d'OpenStreetMap, colombages compris. Plus la rue est étroite et les façades hautes, plus l'ombre calculée est généreuse."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="stylesheet" href="../vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="../css/style.min.css">
+</head>
+<body>
+
+<main class="app-main">
+  <div id="map" role="application" aria-label="Carte : choisissez un départ et une arrivée"></div>
+
+  <button id="locate-btn" class="locate-btn" aria-label="Centrer la carte sur ma position GPS">
+    <span aria-hidden="true">📍</span>
+  </button>
+
+  <header class="app-header">
+    <span class="app-header__logo" aria-hidden="true">☀️</span>
+    <span class="app-header__name">À l'Ombre</span>
+    <span class="app-header__tagline">Le GPS qui vous aide à promener votre chien à l'ombre</span>
+  </header>
+
+  <button id="panel-toggle" class="panel-toggle" aria-expanded="true" aria-controls="control-panel">
+    Réglages
+  </button>
+
+  <div id="heat-banner" class="heat-banner" role="status" aria-live="polite" hidden>
+    <span id="heat-banner-text"></span>
+    <button id="heat-notify-btn" class="heat-banner__btn" hidden
+            aria-label="Recevoir une notification en cas de forte chaleur prévue">Me prévenir</button>
+    <button id="heat-close-btn" class="heat-banner__close" aria-label="Fermer l'alerte chaleur">✕</button>
+  </div>
+
+  <aside id="control-panel" class="panel" aria-label="Recherche et réglages d'itinéraire">
+    <button id="panel-grabber-zone" class="panel__grabber-zone" type="button"
+            aria-label="Replier ou déplier le panneau">
+      <span class="panel__grabber" aria-hidden="true"></span>
+    </button>
+    <div class="panel__scroll">
+
+      <p class="instructions">
+        <strong class="instructions__title">Traversez Strasbourg par les rues les plus fraîches.</strong>
+        <span id="instructions-hint">Le GPS qui vous aide à promener votre chien à l'ombre. Choisissez une durée : la boucle part de chez vous et y revient, près des points d'eau.</span>
+      </p>
+
+      <div class="mode-switch" role="tablist" aria-label="Type de sortie">
+        <button id="mode-loop" class="mode-switch__btn" role="tab" aria-selected="true">🐕 Boucle</button>
+        <button id="mode-ab" class="mode-switch__btn" role="tab" aria-selected="false">Trajet A→B</button>
+      </div>
+
+      <div id="loop-form">
+        <div class="duration-picker" role="radiogroup" aria-label="Durée de la balade">
+          <button class="duration-chip" data-min="20" role="radio" aria-checked="false">20 min</button>
+          <button class="duration-chip" data-min="30" role="radio" aria-checked="false">30 min</button>
+          <button class="duration-chip is-selected" data-min="45" role="radio" aria-checked="true">45 min</button>
+          <button class="duration-chip" data-min="60" role="radio" aria-checked="false">60 min</button>
+        </div>
+        <p class="loop-start-hint" id="loop-start-hint">Départ : votre position 📍 (ou touchez la carte).</p>
+        <button id="loop-go-btn" class="btn btn--primary btn--cta">C'est parti</button>
+      </div>
+
+      <form id="route-form" class="route-form" autocomplete="off" hidden>
+        <div class="route-form__fields">
+          <div class="route-form__field">
+            <span class="route-form__bullet route-form__bullet--a" aria-hidden="true"></span>
+            <input type="text" id="addr-start" class="text-input" inputmode="text"
+                   placeholder="Départ — ex : 10 rue de Rivoli" aria-label="Adresse de départ">
+          </div>
+          <div class="route-form__field">
+            <span class="route-form__bullet route-form__bullet--b" aria-hidden="true"></span>
+            <input type="text" id="addr-end" class="text-input" inputmode="text"
+                   placeholder="Arrivée — ex : place de la République" aria-label="Adresse d'arrivée">
+          </div>
+        </div>
+        <div class="route-form__actions">
+          <button type="submit" id="route-btn" class="btn btn--primary"
+                  aria-label="Calculer les itinéraires entre les deux adresses">Itinéraire</button>
+          <button type="button" id="reset-markers-btn" class="btn btn--secondary"
+                  aria-label="Effacer les points et les trajets">Effacer</button>
+        </div>
+      </form>
+
+      <div id="weather-info" class="weather-info" role="status" aria-live="polite"></div>
+
+      <div class="field">
+        <label for="hour-slider" class="field__label">
+          Heure du trajet <span id="hour-label" class="field__value">14:00</span>
+        </label>
+        <input type="range" id="hour-slider" class="slider" min="6" max="22" step="0.25" value="14"
+               aria-label="Heure de la journée, de 6 heures à 22 heures" aria-valuetext="14h00">
+        <div class="slider__ticks" aria-hidden="true"><span>6h</span><span>14h</span><span>22h</span></div>
+        <p id="sun-info" class="sun-info" role="status" aria-live="polite"></p>
+      </div>
+
+      <details class="map-options">
+        <summary>
+          <span>Options d'affichage</span>
+          <span class="map-options__chevron" aria-hidden="true">›</span>
+        </summary>
+        <div class="field field--switches">
+          <label class="switch-label">
+            <span>Ombres sur la carte</span>
+            <input type="checkbox" id="toggle-shadows" class="switch" checked
+                   aria-label="Afficher les ombres des bâtiments sur la carte">
+          </label>
+          <label class="switch-label">
+            <span>Arbres de Paris</span>
+            <input type="checkbox" id="toggle-trees" class="switch"
+                   aria-label="Afficher les arbres de Paris sur la carte">
+          </label>
+          <label class="switch-label">
+            <span>Carte de confort thermique</span>
+            <input type="checkbox" id="toggle-comfort" class="switch"
+                   aria-label="Colorer les rues selon leur confort thermique estimé ; toucher une rue affiche alors sa fiche">
+          </label>
+        </div>
+        <div id="comfort-legend" class="comfort-legend" hidden aria-hidden="true">
+          <span><i style="background:#4A90D2"></i> Très confortable</span>
+          <span><i style="background:#45A06B"></i> Confortable</span>
+          <span><i style="background:#E7C24A"></i> Intermédiaire</span>
+          <span><i style="background:#E8934A"></i> Chaud</span>
+          <span><i style="background:#DE5449"></i> Très exposé</span>
+        </div>
+      </details>
+
+      <div id="status-message" class="status-message" role="status" aria-live="polite"></div>
+
+      <section id="stats-panel" class="results" hidden aria-label="Résultats des itinéraires">
+
+        <div id="summary-card" class="summary-card">
+          <div class="summary-card__journey" aria-label="Départ et destination">
+            <div class="summary-card__place"><span class="dot dot--a" aria-hidden="true">A</span><span id="summary-from" class="summary-card__place-name">Départ</span></div>
+            <div class="summary-card__place"><span class="dot dot--b" aria-hidden="true">B</span><span id="summary-to" class="summary-card__place-name">Destination</span></div>
+          </div>
+          <div class="summary-card__head">
+            <div>
+              <div id="summary-duration" class="summary-card__duration">—</div>
+              <div id="summary-distance" class="summary-card__distance">—</div>
+            </div>
+            <div class="aci" aria-label="ACI, indice de confort thermique estimé du trajet">
+              <div id="aci-stars" class="aci__stars" aria-hidden="true">★★★★★</div>
+              <div class="aci__value"><span id="aci-value">—</span><span class="aci__max">/100</span></div>
+              <div class="aci__name" id="aci-name" title="Estimation du confort thermique, pas une mesure exacte">ACI</div>
+            </div>
+          </div>
+          <ul id="summary-list" class="summary-card__list"></ul>
+          <div id="temp-estimate" class="temp-estimate" hidden>
+            <span class="temp-estimate__step">Extérieur <strong id="temp-air">—</strong></span>
+            <span class="temp-estimate__arrow" aria-hidden="true">→</span>
+            <span class="temp-estimate__step">Sur ce trajet <strong id="temp-route">—</strong></span>
+            <span id="temp-gain" class="temp-estimate__gain"></span>
+          </div>
+        </div>
+
+        <div id="route-options" class="route-options" role="radiogroup" aria-label="Choix du profil d'itinéraire">
+          <button class="route-option" data-mode="fresh" role="radio" aria-checked="true">
+            <span class="route-option__swatch" style="background:#3E9B6E" aria-hidden="true"></span>
+            <span class="route-option__name">Le plus confortable</span>
+            <span class="route-option__meta" id="option-meta-fresh">—</span>
+          </button>
+          <button class="route-option" data-mode="balanced" role="radio" aria-checked="false">
+            <span class="route-option__swatch" style="background:#4A90D2" aria-hidden="true"></span>
+            <span class="route-option__name">Le meilleur compromis</span>
+            <span class="route-option__meta" id="option-meta-balanced">—</span>
+          </button>
+          <button class="route-option" data-mode="short" role="radio" aria-checked="false">
+            <span class="route-option__swatch" style="background:#E8934A" aria-hidden="true"></span>
+            <span class="route-option__name">Le plus rapide</span>
+            <span class="route-option__meta" id="option-meta-short">—</span>
+          </button>
+        </div>
+
+        <p id="stat-extra" class="stat-extra"></p>
+
+        <div class="results__actions">
+          <button id="start-guidance-btn" class="btn btn--primary btn--cta"
+                  aria-label="Commencer le guidage pas à pas le long de l'itinéraire choisi">
+            Commencer le guidage
+          </button>
+        </div>
+        <button id="edit-route-btn" class="results__edit"
+                aria-label="Réafficher les réglages pour modifier le trajet">
+          Modifier le trajet
+        </button>
+      </section>
+
+      <a class="feedback-link"
+         href="mailto:alombreavecmonchien@gmail.com?subject=alombre%20%E2%80%94%20id%C3%A9e%20ou%20bug"
+         aria-label="Envoyer une idée ou signaler un bug par e-mail">
+        💬 Une idée ? Un bug ?
+      </a>
+
+    </div>
+  </aside>
+
+  <aside id="street-sheet" class="street-sheet" hidden aria-label="Fiche de la rue sélectionnée">
+    <div class="street-sheet__head">
+      <strong id="street-sheet-name">—</strong>
+      <button id="street-sheet-close" class="street-sheet__close" aria-label="Fermer la fiche de rue">✕</button>
+    </div>
+    <ul id="street-sheet-list" class="street-sheet__list"></ul>
+    <p class="street-sheet__note">Estimations indicatives, selon les données disponibles.</p>
+  </aside>
+
+  <button id="recenter-btn" class="recenter-btn" hidden aria-label="Recentrer la carte sur ma position">
+    <span aria-hidden="true">◉</span> Recentrer
+  </button>
+
+  <!-- Bandeau d'instruction en haut, façon Apple Maps piéton -->
+  <div id="nav-banner" class="nav-banner" hidden>
+    <span id="guidance-icon" class="nav-banner__icon" aria-hidden="true">🧭</span>
+    <div class="nav-banner__texts">
+      <div id="guidance-kicker" class="nav-banner__kicker" role="status" aria-live="polite"></div>
+      <div id="guidance-instruction" class="nav-banner__instruction" role="status" aria-live="assertive">…</div>
+      <div id="guidance-next-hint" class="nav-banner__next" role="status" aria-live="polite"></div>
+    </div>
+    <div class="nav-banner__manual" id="guidance-manual-nav" hidden>
+      <button id="guidance-prev" class="nav-banner__arrow" aria-label="Étape précédente">‹</button>
+      <button id="guidance-next" class="nav-banner__arrow" aria-label="Étape suivante">›</button>
+    </div>
+  </div>
+
+  <!-- Annonce contextuelle éphémère (« 🌿 Parc dans 200 m ») -->
+  <div id="nav-announce" class="nav-announce" role="status" aria-live="polite" hidden></div>
+
+  <div id="guidance-sheet" class="nav-sheet" hidden>
+    <button id="guidance-expand" class="nav-sheet__grabber-zone" aria-expanded="false"
+            aria-controls="guidance-details" aria-label="Afficher ou masquer les détails de la balade">
+      <span class="nav-sheet__grabber" aria-hidden="true"></span>
+    </button>
+
+    <div class="nav-sheet__progress" aria-hidden="true">
+      <div id="guidance-progress-fill" class="nav-sheet__progress-fill"></div>
+    </div>
+
+    <div id="guidance-offroute" class="nav-sheet__offroute" hidden>
+      <p>Vous vous éloignez du parcours recommandé.</p>
+      <div class="nav-sheet__offroute-actions">
+        <button id="offroute-back-btn" class="btn btn--secondary">Retour au parcours</button>
+        <button id="offroute-reroute-btn" class="btn btn--primary">Recalculer</button>
+      </div>
+    </div>
+
+    <!-- 3 infos permanentes, jamais plus -->
+    <div class="nav-sheet__essentials">
+      <div class="nav-sheet__essential">
+        <span class="nav-sheet__essential-label">Retour à</span>
+        <strong id="guidance-return">—</strong>
+      </div>
+      <div class="nav-sheet__essential">
+        <span class="nav-sheet__essential-label">Restant</span>
+        <strong id="guidance-eta">—</strong>
+      </div>
+      <div class="nav-sheet__essential">
+        <span class="nav-sheet__essential-label">💧 Fontaine</span>
+        <strong id="guidance-water">—</strong>
+      </div>
+    </div>
+
+    <div class="nav-sheet__footer">
+      <button id="guidance-stop" class="nav-sheet__stop" aria-label="Arrêter la balade">Arrêter</button>
+    </div>
+
+    <div id="guidance-details" class="nav-sheet__details" hidden>
+      <ul id="guidance-details-list" class="nav-sheet__details-list"></ul>
+      <p class="nav-sheet__details-note">Estimations indicatives selon les données disponibles.</p>
+    </div>
+  </div>
+</main>
+
+<!-- Contenu éditorial indexable -->
+<article class="seo-content">
+  <h1>Traversez Strasbourg par les rues les plus fraîches</h1>
+
+  <p>Enclavée dans la plaine du Rhin, Strasbourg connaît des pics de chaleur étouffants. La Grande-Île et la Petite France, avec leurs ruelles serrées et leurs canaux, offrent pourtant de vrais couloirs de fraîcheur : l'application les repère heure par heure et compose l'itinéraire le plus supportable entre vos deux adresses.</p>
+
+  <h2>Trois itinéraires à Strasbourg : confortable, compromis ou rapide</h2>
+  <p>
+    Pour chaque trajet à pied à Strasbourg, <strong>alombre</strong> compare le réseau piéton réel
+    d'OpenStreetMap avec l'ombre portée par chaque bâtiment, calculée d'après la hauteur des
+    immeubles et la position exacte du soleil à l'heure de votre déplacement. Trois options
+    s'affichent — la plus confortable, le meilleur compromis et la plus rapide — avec, pour
+    chacune, la durée, la part du parcours à l'ombre, la température ressentie estimée et
+    l'indice de confort thermique ACI. Le temps supplémentaire est toujours indiqué :
+    c'est vous qui décidez.
+  </p>
+
+  <h2>La météo et les refuges de fraîcheur intégrés</h2>
+  <p>
+    La météo du jour à Strasbourg — température, humidité, vent, pluie — est prise en compte
+    automatiquement, et les passages couverts cartographiés dans OpenStreetMap comptent comme
+    de l'ombre parfaite lorsqu'ils sont ouverts. Un guidage piéton pas à pas vous accompagne
+    ensuite rue par rue, avec recalcul si vous vous écartez du parcours. L'application est
+    gratuite, sans compte, et s'installe sur iPhone comme sur Android.
+  </p>
+
+  <section class="seo-faq" aria-label="Questions fréquentes">
+    <h2>Questions fréquentes — Strasbourg</h2>
+    <details>
+      <summary>Comment éviter la chaleur en traversant Strasbourg à pied ?</summary>
+      <p>Privilégiez les ruelles de la Grande-Île et les abords ombragés des canaux plutôt que les grandes avenues. L'application calcule l'ombre de chaque rue strasbourgeoise selon la position du soleil et vous guide par le chemin le plus frais.</p>
+    </details>
+    <details>
+      <summary>Le calcul d'ombre fonctionne-t-il avec les maisons à colombages ?</summary>
+      <p>Oui : la hauteur de chaque bâtiment vient d'OpenStreetMap, colombages compris. Plus la rue est étroite et les façades hautes, plus l'ombre calculée est généreuse.</p>
+    </details>
+  </section>
+
+  <section aria-label="Autres villes">
+    <h2>alombre dans d'autres villes</h2>
+    <p><a href="../lille/">À l'ombre à Lille</a> · <a href="../lyon/">À l'ombre à Lyon</a> · <a href="../">À l'ombre à Paris</a> · <a href="../">Toutes les villes</a></p>
+  </section>
+
+  <footer class="seo-footer-note">
+    <p>
+      alombre — <a href="https://alombre.net/">alombre.net</a> · Itinéraires piétons à l'ombre à Strasbourg
+      et dans les principales villes françaises · Données : OpenStreetMap, Open-Meteo ·
+      Guides : <a href="../chien-canicule-paris.html">promener son chien en canicule</a> ·
+      <a href="../canicule-paris.html">se déplacer pendant une canicule</a> ·
+      <a href="../ombre-paris.html">comment la carte de l'ombre est calculée</a>.
+    </p>
+    <p>📸 Suivez l'aventure sur <a href="https://www.instagram.com/alombreavecmonchien/">Instagram @alombreavecmonchien</a>.</p>
+  </footer>
+</article>
+
+<script>window.ALOMBRE_CITY = {"slug": "strasbourg", "name": "Strasbourg", "prep": "à Strasbourg", "lat": 48.5734, "lon": 7.7521, "zoom": 16};</script>
+<script src="../vendor/leaflet/leaflet.js" defer></script>
+<script src="../js/cities.min.js" defer></script>
+<script src="../js/sun.min.js" defer></script>
+<script src="../js/geometry.min.js" defer></script>
+<script src="../js/geocode.min.js" defer></script>
+<script src="../js/weather.min.js" defer></script>
+<script src="../js/tiles.min.js" defer></script>
+<script src="../js/overpass.min.js" defer></script>
+<script src="../js/trees.min.js" defer></script>
+<script src="../js/shadows.min.js" defer></script>
+<script src="../js/graph.min.js" defer></script>
+<script src="../js/comfort.min.js" defer></script>
+<script src="../js/cool.min.js" defer></script>
+<script src="../js/guidance.min.js" defer></script>
+<script src="../js/app.min.js" defer></script>
+</body>
+</html>

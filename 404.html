@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page introuvable | alombre</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F2F1EC">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/css/style.min.css">
+<style>
+  /* Styles propres à la 404, dans l'esprit du design system */
+  .nf-wrap {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: var(--bg);
+  }
+  .nf-card {
+    max-width: 460px;
+    width: 100%;
+    text-align: center;
+    background: var(--glass-strong);
+    border: 0.5px solid var(--hairline);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+    padding: 36px 28px 30px;
+    animation: card-in 0.35s var(--ease);
+  }
+  .nf-card__sun { font-size: 2.6rem; }
+  .nf-card h1 {
+    font-size: 1.3rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin: 14px 0 8px;
+  }
+  .nf-card p {
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: var(--text-2);
+    margin: 0 0 20px;
+  }
+  .nf-card .page-cta { margin: 0 0 22px; }
+  .nf-links {
+    border-top: 0.5px solid var(--hairline);
+    padding-top: 16px;
+    font-size: 0.85rem;
+    line-height: 2;
+    color: var(--text-2);
+  }
+  .nf-links a { color: var(--blue-deep); text-decoration: none; }
+  .nf-links a:hover { text-decoration: underline; }
+</style>
+</head>
+<body class="page-body">
+
+<div class="nf-wrap">
+  <main class="nf-card">
+    <div class="nf-card__sun" aria-hidden="true">☀️</div>
+    <h1>Cette page est restée en plein soleil.</h1>
+    <p>Elle n'existe pas ou a été déplacée. Revenez à l'ombre :</p>
+
+    <a class="page-cta" href="/">Ouvrir la carte</a>
+
+    <nav class="nf-links" aria-label="Liens utiles">
+      Villes :
+      <a href="/lyon/">Lyon</a> · <a href="/marseille/">Marseille</a> ·
+      <a href="/toulouse/">Toulouse</a> · <a href="/bordeaux/">Bordeaux</a> ·
+      <a href="/nice/">Nice</a> · <a href="/nantes/">Nantes</a> ·
+      <a href="/lille/">Lille</a> · <a href="/strasbourg/">Strasbourg</a> ·
+      <a href="/montpellier/">Montpellier</a>
+      <br>
+      Guides : <a href="/canicule-paris.html">se déplacer pendant une canicule</a> ·
+      <a href="/ombre-paris.html">la carte de l'ombre expliquée</a>
+    </nav>
+  </main>
+</div>
+
+</body>
+</html>

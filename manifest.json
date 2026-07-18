@@ -1,0 +1,29 @@
+{
+  "name": "À l'Ombre — Itinéraires ombragés à Paris",
+  "short_name": "À l'Ombre",
+  "description": "Marchez à Paris sans cuire : itinéraires piétons à l'ombre, fontaines à boire et îlots de fraîcheur pendant la canicule.",
+  "start_url": "/",
+  "id": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B0D12",
+  "theme_color": "#0B0D12",
+  "orientation": "portrait-primary",
+  "lang": "fr",
+  "dir": "ltr",
+  "categories": ["travel", "navigation", "weather", "health"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Nouvel itinéraire à l'ombre",
+      "short_name": "Itinéraire",
+      "description": "Calculer un trajet piéton ombragé dans Paris",
+      "url": "/",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

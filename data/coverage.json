@@ -1,0 +1,140 @@
+{
+  "v": 1,
+  "_doc": "Manifeste global des villes disponibles en pré-généré. Le frontend le lit une fois au démarrage pour décider, pour chaque bbox demandée, s'il faut tenter les tuiles statiques (ville présente ici) ou aller direct sur Overpass (ville absente ici). partial=true = certaines tuiles sont encore fixture, à regénérer.",
+  "tileZ": 14,
+  "generatedAt": "2026-07-15T05:49:01Z",
+  "cities": [
+    {
+      "slug": "paris",
+      "bbox": {
+        "s": 48.815,
+        "w": 2.224,
+        "n": 48.902,
+        "e": 2.47
+      },
+      "tilesExpected": 84,
+      "tilesGenerated": 83,
+      "partial": true
+    },
+    {
+      "slug": "lyon",
+      "bbox": {
+        "s": 45.72,
+        "w": 4.78,
+        "n": 45.79,
+        "e": 4.88
+      },
+      "tilesExpected": 36,
+      "tilesGenerated": 36,
+      "partial": false
+    },
+    {
+      "slug": "marseille",
+      "bbox": {
+        "s": 43.26,
+        "w": 5.32,
+        "n": 43.35,
+        "e": 5.42
+      },
+      "tilesExpected": 35,
+      "tilesGenerated": 35,
+      "partial": false
+    },
+    {
+      "slug": "toulouse",
+      "bbox": {
+        "s": 43.58,
+        "w": 1.41,
+        "n": 43.63,
+        "e": 1.48
+      },
+      "tilesExpected": 20,
+      "tilesGenerated": 20,
+      "partial": false
+    },
+    {
+      "slug": "bordeaux",
+      "bbox": {
+        "s": 44.8,
+        "w": -0.62,
+        "n": 44.87,
+        "e": -0.54
+      },
+      "tilesExpected": 25,
+      "tilesGenerated": 25,
+      "partial": false
+    },
+    {
+      "slug": "nice",
+      "bbox": {
+        "s": 43.68,
+        "w": 7.24,
+        "n": 43.73,
+        "e": 7.3
+      },
+      "tilesExpected": 16,
+      "tilesGenerated": 16,
+      "partial": false
+    },
+    {
+      "slug": "nantes",
+      "bbox": {
+        "s": 47.19,
+        "w": -1.59,
+        "n": 47.24,
+        "e": -1.52
+      },
+      "tilesExpected": 16,
+      "tilesGenerated": 16,
+      "partial": false
+    },
+    {
+      "slug": "lille",
+      "bbox": {
+        "s": 50.61,
+        "w": 3.03,
+        "n": 50.65,
+        "e": 3.09
+      },
+      "tilesExpected": 16,
+      "tilesGenerated": 16,
+      "partial": false
+    },
+    {
+      "slug": "strasbourg",
+      "bbox": {
+        "s": 48.55,
+        "w": 7.72,
+        "n": 48.605,
+        "e": 7.795
+      },
+      "tilesExpected": 20,
+      "tilesGenerated": 20,
+      "partial": false
+    },
+    {
+      "slug": "montpellier",
+      "bbox": {
+        "s": 43.59,
+        "w": 3.85,
+        "n": 43.63,
+        "e": 3.905
+      },
+      "tilesExpected": 12,
+      "tilesGenerated": 12,
+      "partial": false
+    },
+    {
+      "slug": "grenoble",
+      "bbox": {
+        "s": 45.16,
+        "w": 5.68,
+        "n": 45.21,
+        "e": 5.76
+      },
+      "tilesExpected": 20,
+      "tilesGenerated": 20,
+      "partial": false
+    }
+  ]
+}

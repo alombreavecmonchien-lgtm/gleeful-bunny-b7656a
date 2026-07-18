@@ -1,0 +1,339 @@
+{
+  "_doc": "Registre des villes d'alombre.net — source de vérité unique. Le générateur tools/generate-cities.py produit une page /slug/ par ville (sauf home=true) et le module js/cities.js. Le générateur tools/generate-data.py utilise le champ bbox pour découper la ville en tuiles z=14 et pré-générer les données Overpass. Extensible : ajouter une ville ici puis relancer les générateurs. Pour un autre pays : ajouter country/lang et adapter les générateurs.",
+  "cities": [
+    {
+      "slug": "paris",
+      "home": true,
+      "name": "Paris",
+      "prep": "à Paris",
+      "country": "FR",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "zoom": 16,
+      "bbox": {
+        "s": 48.815,
+        "w": 2.224,
+        "n": 48.902,
+        "e": 2.47
+      },
+      "neighbors": [
+        "lyon",
+        "lille",
+        "nantes"
+      ]
+    },
+    {
+      "slug": "lyon",
+      "name": "Lyon",
+      "prep": "à Lyon",
+      "country": "FR",
+      "lat": 45.764,
+      "lon": 4.8357,
+      "zoom": 16,
+      "bbox": {
+        "s": 45.72,
+        "w": 4.78,
+        "n": 45.79,
+        "e": 4.88
+      },
+      "neighbors": [
+        "marseille",
+        "montpellier",
+        "paris",
+        "grenoble"
+      ],
+      "intro": "Entre Rhône et Saône, Lyon accumule la chaleur dans la Presqu'île et sur les pentes de la Croix-Rousse. Mais la ville a un atout unique : ses traboules et passages couverts, de vraies galeries de fraîcheur que l'application intègre au calcul d'itinéraire. Du Vieux-Lyon aux Terreaux, comparez le chemin le plus rapide et le chemin le plus à l'ombre, heure par heure.",
+      "faq": [
+        {
+          "q": "Où marcher à l'ombre à Lyon pendant une canicule ?",
+          "a": "Les rues étroites du Vieux-Lyon et de la Croix-Rousse offrent l'ombre de leurs façades hautes, et les traboules traversent les immeubles au frais. L'application calcule l'ombre de chaque rue lyonnaise selon l'heure et trace l'itinéraire le plus frais entre votre départ et votre arrivée."
+        },
+        {
+          "q": "Les traboules de Lyon sont-elles prises en compte ?",
+          "a": "Oui : les passages couverts cartographiés dans OpenStreetMap comptent comme de l'ombre parfaite lorsqu'ils sont ouverts, et apparaissent parmi les refuges de fraîcheur le long de votre trajet."
+        }
+      ]
+    },
+    {
+      "slug": "marseille",
+      "name": "Marseille",
+      "prep": "à Marseille",
+      "country": "FR",
+      "lat": 43.2965,
+      "lon": 5.3698,
+      "zoom": 16,
+      "bbox": {
+        "s": 43.26,
+        "w": 5.32,
+        "n": 43.35,
+        "e": 5.42
+      },
+      "neighbors": [
+        "nice",
+        "montpellier",
+        "lyon",
+        "grenoble"
+      ],
+      "intro": "Du Vieux-Port à la Plaine, Marseille cuit vite sous le soleil de Provence — mais les ruelles du Panier et de Noailles gardent l'ombre de leurs façades serrées. L'application calcule, pour chaque trajet à pied, la part du parcours à l'ombre selon l'heure, et vous propose le chemin le plus supportable entre deux adresses marseillaises.",
+      "faq": [
+        {
+          "q": "Comment éviter le plein soleil en marchant à Marseille ?",
+          "a": "Privilégiez les rues étroites orientées nord-sud du Panier et de Noailles, et évitez les grandes artères dégagées aux heures chaudes. L'application compare automatiquement le trajet direct et le trajet le plus ombragé, avec le temps supplémentaire de chacun."
+        },
+        {
+          "q": "Le mistral change-t-il le confort d'un trajet à Marseille ?",
+          "a": "Oui : le vent aide le corps à se refroidir. L'indice de confort ACI intègre le vent et l'humidité de la météo du jour en plus de l'ombre calculée rue par rue."
+        }
+      ]
+    },
+    {
+      "slug": "toulouse",
+      "name": "Toulouse",
+      "prep": "à Toulouse",
+      "country": "FR",
+      "lat": 43.6047,
+      "lon": 1.4442,
+      "zoom": 16,
+      "bbox": {
+        "s": 43.58,
+        "w": 1.41,
+        "n": 43.63,
+        "e": 1.48
+      },
+      "neighbors": [
+        "bordeaux",
+        "montpellier",
+        "marseille"
+      ],
+      "intro": "La brique de la Ville rose emmagasine la chaleur, et les étés toulousains comptent parmi les plus chauds de France. Entre le Capitole, Saint-Sernin et les quais de la Garonne, l'application trace l'itinéraire piéton qui longe le plus possible les façades à l'ombre, à l'heure exacte de votre déplacement.",
+      "faq": [
+        {
+          "q": "Où trouver de l'ombre dans le centre de Toulouse ?",
+          "a": "Les rues étroites entre le Capitole et Esquirol, ainsi que les arcades de la place du Capitole, restent à l'ombre une grande partie de la journée. L'application calcule précisément quelles rues sont ombragées à 10 h, 14 h ou 18 h."
+        },
+        {
+          "q": "Un trajet à l'ombre est-il beaucoup plus long à Toulouse ?",
+          "a": "Rarement : dans le centre ancien, quelques dizaines de mètres de détour suffisent souvent à doubler la part du trajet à l'ombre. Les trois options — confortable, compromis, rapide — sont toujours affichées avec leur durée."
+        }
+      ]
+    },
+    {
+      "slug": "bordeaux",
+      "name": "Bordeaux",
+      "prep": "à Bordeaux",
+      "country": "FR",
+      "lat": 44.8378,
+      "lon": -0.5792,
+      "zoom": 16,
+      "bbox": {
+        "s": 44.8,
+        "w": -0.62,
+        "n": 44.87,
+        "e": -0.54
+      },
+      "neighbors": [
+        "toulouse",
+        "nantes",
+        "paris"
+      ],
+      "intro": "Les grandes façades de pierre blonde réfléchissent le soleil, et les quais de la Garonne offrent peu d'abri aux heures chaudes. Entre les Chartrons, Saint-Pierre et Saint-Michel, l'application repère les rues bordelaises à l'ombre selon l'heure et compose l'itinéraire piéton le plus frais entre vos deux adresses.",
+      "faq": [
+        {
+          "q": "Comment traverser Bordeaux à pied pendant une forte chaleur ?",
+          "a": "Évitez les quais et les grandes places dégagées entre 12 h et 17 h, et préférez les rues étroites du vieux Bordeaux. L'application calcule l'ombre portée par chaque immeuble et vous guide par les rues les plus fraîches."
+        },
+        {
+          "q": "L'application fonctionne-t-elle dans toute la métropole bordelaise ?",
+          "a": "Oui : le calcul d'ombre s'appuie sur OpenStreetMap et fonctionne partout, y compris à Talence, Bègles ou Mérignac. Entrez simplement vos adresses de départ et d'arrivée."
+        }
+      ]
+    },
+    {
+      "slug": "nice",
+      "name": "Nice",
+      "prep": "à Nice",
+      "country": "FR",
+      "lat": 43.7102,
+      "lon": 7.262,
+      "zoom": 16,
+      "bbox": {
+        "s": 43.68,
+        "w": 7.24,
+        "n": 43.73,
+        "e": 7.3
+      },
+      "neighbors": [
+        "marseille",
+        "montpellier",
+        "lyon"
+      ],
+      "intro": "Sur la Promenade des Anglais, l'ombre est rare ; dans le Vieux-Nice, elle est partout. L'application calcule l'ombre de chaque rue niçoise — des ruelles du cours Saleya aux avenues du centre — et trace le trajet piéton qui limite votre exposition au soleil, avec les refuges de fraîcheur sur votre chemin.",
+      "faq": [
+        {
+          "q": "Où marcher à l'ombre à Nice en été ?",
+          "a": "Le Vieux-Nice et ses ruelles hautes et étroites restent frais une grande partie de la journée, contrairement au front de mer. L'application compare le trajet direct et le trajet le plus ombragé pour chaque déplacement."
+        },
+        {
+          "q": "L'humidité niçoise est-elle prise en compte ?",
+          "a": "Oui : l'indice de confort ACI combine l'ombre calculée rue par rue avec la météo du jour — température, humidité et vent — pour estimer le confort réel de votre trajet."
+        }
+      ]
+    },
+    {
+      "slug": "nantes",
+      "name": "Nantes",
+      "prep": "à Nantes",
+      "country": "FR",
+      "lat": 47.2184,
+      "lon": -1.5536,
+      "zoom": 16,
+      "bbox": {
+        "s": 47.19,
+        "w": -1.59,
+        "n": 47.24,
+        "e": -1.52
+      },
+      "neighbors": [
+        "bordeaux",
+        "paris",
+        "lille"
+      ],
+      "intro": "Même la Loire n'empêche plus les étés nantais de chauffer sérieusement. Du Bouffay à la place Graslin, en passant par le passage Pommeraye — un vrai refuge couvert que l'application connaît —, comparez le trajet le plus court et le trajet le plus à l'ombre, calculés sur les vraies rues de Nantes.",
+      "faq": [
+        {
+          "q": "Le passage Pommeraye compte-t-il comme un trajet à l'ombre ?",
+          "a": "Oui : les passages couverts cartographiés dans OpenStreetMap sont considérés comme de l'ombre parfaite pendant leurs horaires d'ouverture, et l'itinéraire confortable les emprunte quand cela en vaut la peine."
+        },
+        {
+          "q": "Comment connaître les rues à l'ombre à Nantes selon l'heure ?",
+          "a": "Bougez simplement le curseur d'heure : l'application recalcule la position du soleil et l'ombre portée par chaque immeuble nantais, et adapte l'itinéraire le plus frais en conséquence."
+        }
+      ]
+    },
+    {
+      "slug": "lille",
+      "name": "Lille",
+      "prep": "à Lille",
+      "country": "FR",
+      "lat": 50.6292,
+      "lon": 3.0573,
+      "zoom": 16,
+      "bbox": {
+        "s": 50.61,
+        "w": 3.03,
+        "n": 50.65,
+        "e": 3.09
+      },
+      "neighbors": [
+        "paris",
+        "nantes",
+        "strasbourg"
+      ],
+      "intro": "Les canicules n'épargnent plus le Nord, et le pavé lillois restitue la chaleur jusqu'au soir. Entre le Vieux-Lille, la Grand'Place et Wazemmes, l'application calcule l'ombre des façades flamandes heure par heure et vous propose l'itinéraire piéton le plus frais, avec l'estimation de température ressentie.",
+      "faq": [
+        {
+          "q": "Où trouver de la fraîcheur à Lille pendant une canicule ?",
+          "a": "Les rues étroites du Vieux-Lille offrent une ombre généreuse, contrairement aux grandes places. L'application repère les rues à l'ombre à l'heure de votre trajet et les intègre à l'itinéraire confortable."
+        },
+        {
+          "q": "L'application fonctionne-t-elle aussi à Roubaix ou Villeneuve-d'Ascq ?",
+          "a": "Oui : le calcul s'appuie sur OpenStreetMap et fonctionne dans toute la métropole lilloise. Entrez vos adresses ou touchez la carte pour poser votre départ et votre arrivée."
+        }
+      ]
+    },
+    {
+      "slug": "strasbourg",
+      "name": "Strasbourg",
+      "prep": "à Strasbourg",
+      "country": "FR",
+      "lat": 48.5734,
+      "lon": 7.7521,
+      "zoom": 16,
+      "bbox": {
+        "s": 48.55,
+        "w": 7.72,
+        "n": 48.605,
+        "e": 7.795
+      },
+      "neighbors": [
+        "lille",
+        "lyon",
+        "paris"
+      ],
+      "intro": "Enclavée dans la plaine du Rhin, Strasbourg connaît des pics de chaleur étouffants. La Grande-Île et la Petite France, avec leurs ruelles serrées et leurs canaux, offrent pourtant de vrais couloirs de fraîcheur : l'application les repère heure par heure et compose l'itinéraire le plus supportable entre vos deux adresses.",
+      "faq": [
+        {
+          "q": "Comment éviter la chaleur en traversant Strasbourg à pied ?",
+          "a": "Privilégiez les ruelles de la Grande-Île et les abords ombragés des canaux plutôt que les grandes avenues. L'application calcule l'ombre de chaque rue strasbourgeoise selon la position du soleil et vous guide par le chemin le plus frais."
+        },
+        {
+          "q": "Le calcul d'ombre fonctionne-t-il avec les maisons à colombages ?",
+          "a": "Oui : la hauteur de chaque bâtiment vient d'OpenStreetMap, colombages compris. Plus la rue est étroite et les façades hautes, plus l'ombre calculée est généreuse."
+        }
+      ]
+    },
+    {
+      "slug": "montpellier",
+      "name": "Montpellier",
+      "prep": "à Montpellier",
+      "country": "FR",
+      "lat": 43.6108,
+      "lon": 3.8767,
+      "zoom": 16,
+      "bbox": {
+        "s": 43.59,
+        "w": 3.85,
+        "n": 43.63,
+        "e": 3.905
+      },
+      "neighbors": [
+        "marseille",
+        "toulouse",
+        "nice",
+        "grenoble"
+      ],
+      "intro": "Ville la plus ensoleillée de France ou presque, Montpellier a appris à vivre avec la chaleur : l'Écusson et ses ruelles médiévales restent frais quand l'esplanade et Antigone brûlent. L'application calcule l'ombre de chaque rue montpelliéraine à l'heure de votre trajet et trace le chemin piéton le plus confortable.",
+      "faq": [
+        {
+          "q": "Où marcher à l'ombre à Montpellier en plein été ?",
+          "a": "L'Écusson, avec ses rues étroites et hautes, garde l'ombre presque toute la journée — contrairement aux quartiers modernes très minéraux. L'application compare pour vous le trajet rapide et le trajet le plus ombragé."
+        },
+        {
+          "q": "À quelle heure marcher à Montpellier pendant une canicule ?",
+          "a": "Avant 10 h et après 19 h, le soleil bas allonge les ombres et des rues entières deviennent praticables. Le curseur d'heure de l'application montre exactement comment l'ombre évolue."
+        }
+      ]
+    },
+    {
+      "slug": "grenoble",
+      "name": "Grenoble",
+      "prep": "à Grenoble",
+      "country": "FR",
+      "lat": 45.1885,
+      "lon": 5.7245,
+      "zoom": 16,
+      "bbox": {
+        "s": 45.16,
+        "w": 5.68,
+        "n": 45.21,
+        "e": 5.76
+      },
+      "neighbors": [
+        "lyon",
+        "marseille",
+        "montpellier"
+      ],
+      "intro": "Cernée par trois massifs, Grenoble est la grande ville la plus chaude de France en été : la cuvette piège la chaleur et l'air. Mais les cours plantés, les quais de l'Isère et les rues serrées du vieux Grenoble offrent de vrais couloirs d'ombre. L'application repère, rue par rue et heure par heure, le chemin le plus frais pour promener votre chien entre le Jardin de Ville, Championnet et les berges.",
+      "faq": [
+        {
+          "q": "Où promener son chien à l'ombre à Grenoble pendant une canicule ?",
+          "a": "Les quais de l'Isère et du Drac, les cours arborés (cours Berriat, cours Jean-Jaurès) et les ruelles du centre historique gardent l'ombre une grande partie de la journée. L'application calcule l'ombre de chaque rue grenobloise et trace la boucle la plus fraîche depuis votre position."
+        },
+        {
+          "q": "À quelle heure sortir son chien à Grenoble l'été ?",
+          "a": "Dans la cuvette grenobloise, la chaleur monte vite et retombe tard. Privilégiez le petit matin avant 9 h et la soirée après 20 h, quand le soleil passe derrière les massifs et que de longues ombres couvrent les rues. Le curseur d'heure de l'application montre exactement quand l'ombre revient."
+        }
+      ]
+    }
+  ]
+}

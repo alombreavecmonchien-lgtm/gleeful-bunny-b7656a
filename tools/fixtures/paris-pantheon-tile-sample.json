@@ -1,0 +1,181 @@
+{
+  "version": 0.6,
+  "generator": "hand-crafted fixture — représente une réponse Overpass réaliste pour la tuile z=14 x=8298 y=5637 (5e arrondissement, autour du Panthéon). Utilisé pour valider le format de tuile alombre sans dépendance réseau. À remplacer par une vraie réponse Overpass en production.",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-08T12:00:00Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+    { "type": "node", "id": 1001, "lat": 48.84610, "lon": 2.34590 },
+    { "type": "node", "id": 1002, "lat": 48.84610, "lon": 2.34700 },
+    { "type": "node", "id": 1003, "lat": 48.84680, "lon": 2.34700 },
+    { "type": "node", "id": 1004, "lat": 48.84680, "lon": 2.34590 },
+
+    { "type": "node", "id": 1101, "lat": 48.84860, "lon": 2.34290 },
+    { "type": "node", "id": 1102, "lat": 48.84860, "lon": 2.34380 },
+    { "type": "node", "id": 1103, "lat": 48.84920, "lon": 2.34380 },
+    { "type": "node", "id": 1104, "lat": 48.84920, "lon": 2.34290 },
+
+    { "type": "node", "id": 1201, "lat": 48.84120, "lon": 2.34120 },
+    { "type": "node", "id": 1202, "lat": 48.84120, "lon": 2.34200 },
+    { "type": "node", "id": 1203, "lat": 48.84175, "lon": 2.34200 },
+    { "type": "node", "id": 1204, "lat": 48.84175, "lon": 2.34120 },
+
+    { "type": "node", "id": 1301, "lat": 48.84400, "lon": 2.33200 },
+    { "type": "node", "id": 1302, "lat": 48.84400, "lon": 2.33280 },
+    { "type": "node", "id": 1303, "lat": 48.84445, "lon": 2.33280 },
+    { "type": "node", "id": 1304, "lat": 48.84445, "lon": 2.33200 },
+
+    { "type": "node", "id": 1401, "lat": 48.84700, "lon": 2.33900 },
+    { "type": "node", "id": 1402, "lat": 48.84700, "lon": 2.33960 },
+    { "type": "node", "id": 1403, "lat": 48.84745, "lon": 2.33960 },
+    { "type": "node", "id": 1404, "lat": 48.84745, "lon": 2.33900 },
+
+    { "type": "node", "id": 2001, "lat": 48.84665, "lon": 2.34220 },
+    { "type": "node", "id": 2002, "lat": 48.84665, "lon": 2.34350 },
+    { "type": "node", "id": 2003, "lat": 48.84665, "lon": 2.34490 },
+    { "type": "node", "id": 2004, "lat": 48.84665, "lon": 2.34590 },
+
+    { "type": "node", "id": 2101, "lat": 48.84800, "lon": 2.34350 },
+    { "type": "node", "id": 2102, "lat": 48.84700, "lon": 2.34350 },
+    { "type": "node", "id": 2103, "lat": 48.84600, "lon": 2.34350 },
+    { "type": "node", "id": 2104, "lat": 48.84500, "lon": 2.34350 },
+    { "type": "node", "id": 2105, "lat": 48.84400, "lon": 2.34350 },
+
+    { "type": "node", "id": 2201, "lat": 48.84665, "lon": 2.34350 },
+    { "type": "node", "id": 2202, "lat": 48.84668, "lon": 2.34400 },
+    { "type": "node", "id": 2203, "lat": 48.84672, "lon": 2.34455 },
+    { "type": "node", "id": 2204, "lat": 48.84680, "lon": 2.34495 },
+
+    { "type": "node", "id": 2301, "lat": 48.84590, "lon": 2.34700 },
+    { "type": "node", "id": 2302, "lat": 48.84610, "lon": 2.34700 },
+    { "type": "node", "id": 2303, "lat": 48.84630, "lon": 2.34700 },
+
+    { "type": "node", "id": 3001, "lat": 48.84200, "lon": 2.33750 },
+    { "type": "node", "id": 3002, "lat": 48.84200, "lon": 2.34600 },
+    { "type": "node", "id": 3003, "lat": 48.84350, "lon": 2.34600 },
+    { "type": "node", "id": 3004, "lat": 48.84350, "lon": 2.33750 },
+
+    { "type": "node", "id": 3101, "lat": 48.84250, "lon": 2.34100 },
+    { "type": "node", "id": 3102, "lat": 48.84250, "lon": 2.34140 },
+    { "type": "node", "id": 3103, "lat": 48.84275, "lon": 2.34140 },
+    { "type": "node", "id": 3104, "lat": 48.84275, "lon": 2.34100 },
+
+    { "type": "node", "id": 3201, "lat": 48.83900, "lon": 2.33400 },
+    { "type": "node", "id": 3202, "lat": 48.83900, "lon": 2.33500 },
+    { "type": "node", "id": 3203, "lat": 48.83950, "lon": 2.33500 },
+    { "type": "node", "id": 3204, "lat": 48.83950, "lon": 2.33400 },
+
+    { "type": "node", "id": 5001, "lat": 48.84670, "lon": 2.34580,
+      "tags": { "amenity": "drinking_water" } },
+    { "type": "node", "id": 5002, "lat": 48.84540, "lon": 2.34350,
+      "tags": { "amenity": "drinking_water", "fountain": "bubbler" } },
+    { "type": "node", "id": 5101, "lat": 48.84660, "lon": 2.34600,
+      "tags": { "amenity": "bench" } },
+    { "type": "node", "id": 5102, "lat": 48.84250, "lon": 2.34200,
+      "tags": { "amenity": "bench", "backrest": "yes" } },
+    { "type": "node", "id": 5201, "lat": 48.84680, "lon": 2.34710,
+      "tags": { "amenity": "toilets", "wheelchair": "yes" } },
+
+    { "type": "way", "id": 10001,
+      "nodes": [1001, 1002, 1003, 1004, 1001],
+      "tags": {
+        "building": "yes",
+        "name": "Panthéon",
+        "height": "83",
+        "historic": "monument"
+      }
+    },
+
+    { "type": "way", "id": 10002,
+      "nodes": [1101, 1102, 1103, 1104, 1101],
+      "tags": {
+        "building": "yes",
+        "name": "Sorbonne (aile Est)",
+        "building:levels": "6"
+      }
+    },
+
+    { "type": "way", "id": 10003,
+      "nodes": [1201, 1202, 1203, 1204, 1201],
+      "tags": {
+        "building": "residential"
+      }
+    },
+
+    { "type": "way", "id": 10004,
+      "nodes": [1301, 1302, 1303, 1304, 1301],
+      "tags": {
+        "building": "yes",
+        "building:levels": "40"
+      }
+    },
+
+    { "type": "way", "id": 10005,
+      "nodes": [1401, 1402, 1403, 1404, 1401],
+      "tags": {
+        "building": "apartments",
+        "height": "18.5 m"
+      }
+    },
+
+    { "type": "way", "id": 20001,
+      "nodes": [2001, 2002, 2003, 2004],
+      "tags": {
+        "highway": "residential",
+        "name": "Rue Soufflot",
+        "surface": "asphalt"
+      }
+    },
+
+    { "type": "way", "id": 20002,
+      "nodes": [2101, 2102, 2103, 2104, 2105],
+      "tags": {
+        "highway": "secondary",
+        "name": "Boulevard Saint-Michel",
+        "lanes": "2"
+      }
+    },
+
+    { "type": "way", "id": 20003,
+      "nodes": [2201, 2202, 2203, 2204],
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      }
+    },
+
+    { "type": "way", "id": 20004,
+      "nodes": [2301, 2302, 2303],
+      "tags": {
+        "highway": "steps",
+        "step_count": "18"
+      }
+    },
+
+    { "type": "way", "id": 30001,
+      "nodes": [3001, 3002, 3003, 3004, 3001],
+      "tags": {
+        "leisure": "park",
+        "name": "Jardin du Luxembourg (bordure nord)"
+      }
+    },
+
+    { "type": "way", "id": 30002,
+      "nodes": [3101, 3102, 3103, 3104, 3101],
+      "tags": {
+        "leisure": "dog_park",
+        "name": "Enclos chiens Luxembourg"
+      }
+    },
+
+    { "type": "way", "id": 30003,
+      "nodes": [3201, 3202, 3203, 3204, 3201],
+      "tags": {
+        "landuse": "grass"
+      }
+    }
+
+  ]
+}

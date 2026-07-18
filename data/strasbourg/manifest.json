@@ -1,0 +1,288 @@
+{
+  "v": 1,
+  "city": "strasbourg",
+  "tileZ": 14,
+  "tiles": {
+    "8543,5653": {
+      "generated": "2026-07-09T21:26:53Z",
+      "bytes": 744082,
+      "querySeconds": 1.5,
+      "queryHash": "c11b239b6925",
+      "counts": {
+        "buildings": 2145,
+        "highways": 1096,
+        "pois_water": 0,
+        "pois_benches": 26,
+        "pois_toilets": 0,
+        "parks": 652
+      }
+    },
+    "8543,5654": {
+      "generated": "2026-07-09T21:27:07Z",
+      "bytes": 1055858,
+      "querySeconds": 10.6,
+      "queryHash": "f7fd0ea657fe",
+      "counts": {
+        "buildings": 3456,
+        "highways": 1160,
+        "pois_water": 4,
+        "pois_benches": 90,
+        "pois_toilets": 1,
+        "parks": 621
+      }
+    },
+    "8543,5655": {
+      "generated": "2026-07-09T21:27:11Z",
+      "bytes": 642087,
+      "querySeconds": 1.1,
+      "queryHash": "d0296a0fca72",
+      "counts": {
+        "buildings": 1917,
+        "highways": 1083,
+        "pois_water": 5,
+        "pois_benches": 56,
+        "pois_toilets": 2,
+        "parks": 204
+      }
+    },
+    "8543,5656": {
+      "generated": "2026-07-09T21:28:12Z",
+      "bytes": 442160,
+      "querySeconds": 42.1,
+      "queryHash": "bd812ac6626a",
+      "counts": {
+        "buildings": 1693,
+        "highways": 738,
+        "pois_water": 1,
+        "pois_benches": 28,
+        "pois_toilets": 1,
+        "parks": 48
+      }
+    },
+    "8543,5657": {
+      "generated": "2026-07-09T21:28:16Z",
+      "bytes": 288407,
+      "querySeconds": 1.0,
+      "queryHash": "5d4dc6671fba",
+      "counts": {
+        "buildings": 1152,
+        "highways": 287,
+        "pois_water": 0,
+        "pois_benches": 1,
+        "pois_toilets": 0,
+        "parks": 81
+      }
+    },
+    "8544,5653": {
+      "generated": "2026-07-09T21:28:21Z",
+      "bytes": 1644210,
+      "querySeconds": 1.7,
+      "queryHash": "e56e0c1409b5",
+      "counts": {
+        "buildings": 7330,
+        "highways": 1479,
+        "pois_water": 4,
+        "pois_benches": 147,
+        "pois_toilets": 1,
+        "parks": 616
+      }
+    },
+    "8544,5654": {
+      "generated": "2026-07-09T21:28:25Z",
+      "bytes": 1036643,
+      "querySeconds": 1.2,
+      "queryHash": "677d68338754",
+      "counts": {
+        "buildings": 3656,
+        "highways": 1230,
+        "pois_water": 3,
+        "pois_benches": 93,
+        "pois_toilets": 1,
+        "parks": 519
+      }
+    },
+    "8544,5655": {
+      "generated": "2026-07-10T07:16:30Z",
+      "bytes": 1347676,
+      "querySeconds": 1.6,
+      "queryHash": "ac8e1b679f4e",
+      "counts": {
+        "buildings": 3346,
+        "highways": 2389,
+        "pois_water": 17,
+        "pois_benches": 272,
+        "pois_toilets": 16,
+        "parks": 212
+      }
+    },
+    "8544,5656": {
+      "generated": "2026-07-10T16:28:18Z",
+      "bytes": 564905,
+      "querySeconds": 3.7,
+      "queryHash": "35445a0c4090",
+      "counts": {
+        "buildings": 1722,
+        "highways": 1206,
+        "pois_water": 4,
+        "pois_benches": 78,
+        "pois_toilets": 4,
+        "parks": 100
+      }
+    },
+    "8544,5657": {
+      "generated": "2026-07-10T07:19:26Z",
+      "bytes": 628992,
+      "querySeconds": 1.2,
+      "queryHash": "2b3aac8726d4",
+      "counts": {
+        "buildings": 2490,
+        "highways": 718,
+        "pois_water": 0,
+        "pois_benches": 16,
+        "pois_toilets": 0,
+        "parks": 17
+      }
+    },
+    "8545,5653": {
+      "generated": "2026-07-10T07:19:30Z",
+      "bytes": 895672,
+      "querySeconds": 1.7,
+      "queryHash": "8bc3a0ea95b2",
+      "counts": {
+        "buildings": 3048,
+        "highways": 1332,
+        "pois_water": 2,
+        "pois_benches": 146,
+        "pois_toilets": 0,
+        "parks": 397
+      }
+    },
+    "8545,5654": {
+      "generated": "2026-07-10T07:19:35Z",
+      "bytes": 759646,
+      "querySeconds": 1.0,
+      "queryHash": "3e2f65323c09",
+      "counts": {
+        "buildings": 1901,
+        "highways": 1314,
+        "pois_water": 4,
+        "pois_benches": 275,
+        "pois_toilets": 7,
+        "parks": 316
+      }
+    },
+    "8545,5655": {
+      "generated": "2026-07-10T07:21:56Z",
+      "bytes": 1039090,
+      "querySeconds": 49.7,
+      "queryHash": "3fc09f97d603",
+      "counts": {
+        "buildings": 2642,
+        "highways": 1855,
+        "pois_water": 6,
+        "pois_benches": 331,
+        "pois_toilets": 4,
+        "parks": 292
+      }
+    },
+    "8545,5656": {
+      "generated": "2026-07-10T07:22:01Z",
+      "bytes": 1200337,
+      "querySeconds": 2.0,
+      "queryHash": "d0bfe50043cc",
+      "counts": {
+        "buildings": 3790,
+        "highways": 2171,
+        "pois_water": 8,
+        "pois_benches": 223,
+        "pois_toilets": 6,
+        "parks": 239
+      }
+    },
+    "8545,5657": {
+      "generated": "2026-07-10T07:23:04Z",
+      "bytes": 458919,
+      "querySeconds": 48.1,
+      "queryHash": "ddce0c751260",
+      "counts": {
+        "buildings": 1540,
+        "highways": 1000,
+        "pois_water": 2,
+        "pois_benches": 3,
+        "pois_toilets": 1,
+        "parks": 57
+      }
+    },
+    "8546,5653": {
+      "generated": "2026-07-10T07:23:08Z",
+      "bytes": 693725,
+      "querySeconds": 1.3,
+      "queryHash": "1fae60b428ee",
+      "counts": {
+        "buildings": 3248,
+        "highways": 412,
+        "pois_water": 0,
+        "pois_benches": 26,
+        "pois_toilets": 0,
+        "parks": 45
+      }
+    },
+    "8546,5654": {
+      "generated": "2026-07-10T07:23:13Z",
+      "bytes": 608185,
+      "querySeconds": 1.0,
+      "queryHash": "501f1fa406be",
+      "counts": {
+        "buildings": 2212,
+        "highways": 573,
+        "pois_water": 6,
+        "pois_benches": 28,
+        "pois_toilets": 0,
+        "parks": 101
+      }
+    },
+    "8546,5655": {
+      "generated": "2026-07-10T07:24:26Z",
+      "bytes": 311847,
+      "querySeconds": 58.2,
+      "queryHash": "05cf9e4603c5",
+      "counts": {
+        "buildings": 1041,
+        "highways": 430,
+        "pois_water": 1,
+        "pois_benches": 5,
+        "pois_toilets": 0,
+        "parks": 22
+      }
+    },
+    "8546,5656": {
+      "generated": "2026-07-10T07:24:30Z",
+      "bytes": 337129,
+      "querySeconds": 0.9,
+      "queryHash": "401b7523b44e",
+      "counts": {
+        "buildings": 632,
+        "highways": 918,
+        "pois_water": 3,
+        "pois_benches": 68,
+        "pois_toilets": 6,
+        "parks": 142
+      }
+    },
+    "8546,5657": {
+      "generated": "2026-07-10T07:24:35Z",
+      "bytes": 109574,
+      "querySeconds": 1.5,
+      "queryHash": "a7263d7014b0",
+      "counts": {
+        "buildings": 354,
+        "highways": 159,
+        "pois_water": 0,
+        "pois_benches": 0,
+        "pois_toilets": 0,
+        "parks": 22
+      }
+    }
+  },
+  "generatedAt": "2026-07-10T16:28:18Z"
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L'ombre à Paris, rue par rue : la carte de l'ombre expliquée | À l'Ombre</title>
+<meta name="description" content="Comment savoir quelles rues de Paris sont à l'ombre à 10 h, 14 h ou 18 h ? Hauteur des immeubles, position du soleil, orientation des rues : la carte de l'ombre d'alombre.net expliquée simplement.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://alombre.net/ombre-paris.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="À l'Ombre">
+<meta property="og:title" content="L'ombre à Paris, rue par rue : la carte de l'ombre expliquée">
+<meta property="og:description" content="Hauteur des immeubles, position du soleil, orientation des rues : comment alombre.net calcule l'ombre de chaque rue de Paris, heure par heure.">
+<meta property="og:url" content="https://alombre.net/ombre-paris.html">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://alombre.net/icons/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0B0D12">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://alombre.net/ombre-paris.html#article",
+      "headline": "L'ombre à Paris, rue par rue : la carte de l'ombre expliquée",
+      "description": "Comment alombre.net calcule l'ombre portée par chaque immeuble de Paris, heure par heure : hauteur des bâtiments, position astronomique du soleil, orientation des rues.",
+      "inLanguage": "fr-FR",
+      "author": { "@type": "Organization", "name": "À l'Ombre", "url": "https://alombre.net/" },
+      "publisher": { "@type": "Organization", "name": "À l'Ombre", "url": "https://alombre.net/" },
+      "mainEntityOfPage": "https://alombre.net/ombre-paris.html",
+      "image": "https://alombre.net/icons/og-image.png"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "À l'Ombre", "item": "https://alombre.net/" },
+        { "@type": "ListItem", "position": 2, "name": "L'ombre à Paris, rue par rue", "item": "https://alombre.net/ombre-paris.html" }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="css/style.min.css">
+</head>
+<body class="page-body">
+
+<header class="page-header">
+  <a class="page-header__back" href="/">‹ Ouvrir la carte</a>
+  <a href="/">☀️ À l'Ombre</a>
+</header>
+
+<article class="seo-content">
+  <h1>L'ombre à Paris, rue par rue : la carte de l'ombre expliquée</h1>
+
+  <p>
+    À 14 h en plein été, la rue de Rivoli est un four ; à 30 mètres de là, la rue du Roi-de-Sicile
+    est presque entièrement à l'ombre. Savoir <strong>quelles rues sont à l'ombre, à quelle
+    heure</strong>, transforme un trajet pénible en promenade supportable. C'est exactement ce
+    que calcule <a href="/">alombre.net</a>. Voici comment — sans une ligne de jargon.
+  </p>
+
+  <h2>Le soleil d'abord : une position qui se calcule à la minute près</h2>
+  <p>
+    La position du soleil dans le ciel parisien ne doit rien au hasard : elle dépend du jour de
+    l'année et de l'heure. En été, le soleil se lève au nord-est, culmine plein sud vers 14 h
+    (heure légale) à environ 65° de hauteur, puis descend vers le nord-ouest. Plus il est bas,
+    plus les ombres s'allongent : à 9 h ou à 19 h, un immeuble de 18 mètres projette une ombre
+    de plus de 30 mètres — de quoi couvrir toute la largeur d'une rue.
+  </p>
+
+  <h2>Les immeubles ensuite : chaque bâtiment projette son ombre</h2>
+  <p>
+    La carte collaborative OpenStreetMap décrit la forme et la hauteur (ou le nombre d'étages)
+    de la quasi-totalité des bâtiments parisiens. En combinant la géométrie de chaque immeuble
+    avec la position du soleil, on obtient l'ombre portée au sol, bâtiment par bâtiment. C'est
+    la « carte de l'ombre » que vous voyez se déplacer quand vous bougez le curseur d'heure
+    dans l'application : les ombres pivotent d'ouest en est au fil de la journée, s'étirent le
+    matin et le soir, se rétractent à la mi-journée.
+  </p>
+
+  <h2>Les rues enfin : chaque tronçon reçoit une note d'ombre</h2>
+  <p>
+    L'application découpe le réseau piéton en tronçons de quelques dizaines de mètres et
+    vérifie, tous les 8 mètres, si le point est couvert par l'ombre d'un bâtiment ou d'un
+    arbre. Chaque tronçon reçoit ainsi un pourcentage d'ombre pour l'heure choisie. Le
+    calculateur d'itinéraire cherche alors le chemin qui maximise les mètres ombragés — en
+    n'acceptant un détour que s'il en vaut la peine. Les passages couverts parisiens et les
+    galeries sont même considérés comme de l'ombre parfaite, lorsqu'ils sont ouverts.
+  </p>
+
+  <h2>Ce que ça change concrètement</h2>
+  <p>
+    Sur un trajet typique de 20 minutes dans le centre de Paris, l'écart entre le chemin le
+    plus direct et le chemin le plus frais est en général de 2 à 4 minutes… pour passer de
+    30-40 % d'ombre à 70-85 %. Ajoutez les <strong>fontaines à boire</strong> à moins de
+    50 mètres du parcours et les <strong>îlots de fraîcheur</strong> de la Ville de Paris,
+    et le même déplacement devient nettement plus supportable. L'indice de confort
+    thermique ACI (Alombre Comfort Index) résume tout cela en une estimation de 0 à 100.
+  </p>
+
+  <p>
+    Pour les conseils pratiques — horaires, hydratation, pauses fraîcheur — lisez aussi notre
+    guide <a href="canicule-paris.html">« Canicule à Paris : se déplacer à pied sans souffrir
+    de la chaleur »</a>.
+  </p>
+
+  <p><a class="page-cta" href="/">Voir l'ombre dans ma rue maintenant →</a></p>
+
+  <footer class="seo-footer-note">
+    <p>
+      À l'Ombre — <a href="https://alombre.net/">alombre.net</a> · Voir aussi :
+      <a href="canicule-paris.html">Canicule à Paris : conseils pour les piétons</a> ·
+      Données : OpenStreetMap, Ville de Paris, Open-Meteo.
+    </p>
+    <p>📸 Suivez l'aventure sur <a href="https://www.instagram.com/alombreavecmonchien/">Instagram @alombreavecmonchien</a>.</p>
+  </footer>
+</article>
+
+</body>
+</html>
